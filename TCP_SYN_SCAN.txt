@@ -1,0 +1,234 @@
+# Nmap 7.95 scan initiated Mon Sep 22 19:05:57 2025 as: /usr/lib/nmap/nmap --privileged -sS -oN TCP_SYN_SCAN.txt 172.16.1.0/24
+Nmap scan report for 172.16.1.32
+Host is up (0.032s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+80/tcp   open  http
+7070/tcp open  realserver
+MAC Address: 90:10:57:FB:5F:E5 (Unknown)
+
+Nmap scan report for 172.16.1.65
+Host is up (0.11s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+5357/tcp open  wsdapi
+MAC Address: 28:C5:D2:2C:45:AC (Intel Corporate)
+
+Nmap scan report for 172.16.1.104
+Host is up (0.0038s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+8080/tcp open  http-proxy
+MAC Address: 60:22:32:A8:0E:71 (Ubiquiti)
+
+Nmap scan report for 172.16.1.147
+Host is up (0.031s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+7070/tcp open  realserver
+MAC Address: A8:6B:AD:72:94:DB (Hon Hai Precision Ind.)
+
+Nmap scan report for 172.16.1.148
+Host is up (0.12s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+3306/tcp open  mysql
+MAC Address: A0:59:50:82:49:B6 (Intel Corporate)
+
+Nmap scan report for 172.16.1.159
+Host is up (0.023s latency).
+All 1000 scanned ports on 172.16.1.159 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: A8:41:F4:60:2C:7B (AzureWave Technology)
+
+Nmap scan report for 172.16.1.178
+Host is up (0.0057s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:20:AC (Unknown)
+
+Nmap scan report for 172.16.1.179
+Host is up (0.0070s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:10:F8 (Unknown)
+
+Nmap scan report for 172.16.1.180
+Host is up (0.0068s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:12:16 (Unknown)
+
+Nmap scan report for 172.16.1.181
+Host is up (0.0082s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:21:68 (Unknown)
+
+Nmap scan report for 172.16.1.182
+Host is up (0.0041s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:20:CE (Unknown)
+
+Nmap scan report for 172.16.1.183
+Host is up (0.0068s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:20:64 (Unknown)
+
+Nmap scan report for 172.16.1.185
+Host is up (0.30s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:20:BA (Unknown)
+
+Nmap scan report for 172.16.1.186
+Host is up (0.10s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:11:E0 (Unknown)
+
+Nmap scan report for 172.16.1.187
+Host is up (0.0045s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:20:7A (Unknown)
+
+Nmap scan report for 172.16.1.188
+Host is up (0.0047s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:11:E6 (Unknown)
+
+Nmap scan report for 172.16.1.189
+Host is up (0.10s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:10:22 (Unknown)
+
+Nmap scan report for 172.16.1.190
+Host is up (0.0056s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:10:AA (Unknown)
+
+Nmap scan report for 172.16.1.191
+Host is up (0.0063s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:10:DE (Unknown)
+
+Nmap scan report for 172.16.1.192
+Host is up (0.0054s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:22:4E (Unknown)
+
+Nmap scan report for 172.16.1.193
+Host is up (0.0044s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:10:F6 (Unknown)
+
+Nmap scan report for 172.16.1.194
+Host is up (0.27s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:11:EA (Unknown)
+
+Nmap scan report for 172.16.1.196
+Host is up (0.63s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:22:24 (Unknown)
+
+Nmap scan report for 172.16.1.197
+Host is up (0.0034s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:10:86 (Unknown)
+
+Nmap scan report for 172.16.1.198
+Host is up (0.0049s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: A8:6E:84:93:20:EE (Unknown)
+
+Nmap scan report for 172.16.1.250
+Host is up (0.0044s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+44443/tcp open  coldfusion-auth
+MAC Address: 5C:E9:31:E8:EF:04 (TP-Link Limited)
+
+Nmap scan report for 172.16.1.117
+Host is up (0.0000040s latency).
+All 1000 scanned ports on 172.16.1.117 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+# Nmap done at Mon Sep 22 19:07:28 2025 -- 256 IP addresses (27 hosts up) scanned in 90.66 seconds
